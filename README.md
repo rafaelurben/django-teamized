@@ -68,7 +68,7 @@ frontend development server needs this to correctly load other assets from the m
 
 1. Install `uv` (if not already installed): https://docs.astral.sh/uv/getting-started/installation/
 2. Install the dependencies (in editable mode for development)
-    - `uv sync --all-extras`
+    - `uv sync`
 3. Either continue with your existing Django project or use the provided `devproject`
     - Using your existing Django project:
         1. Add the `teamized` settings to your Django project's settings file

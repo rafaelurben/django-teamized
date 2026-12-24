@@ -4,9 +4,21 @@ const fs = require('node:fs');
 const path = require('node:path');
 const webpack = require('webpack');
 
-const version = fs
-    .readFileSync(path.resolve(__dirname, '../_version.txt'), 'utf-8')
-    .trim();
+// Extract current project version
+const pyproject = fs.readFileSync(
+    path.resolve(__dirname, '../pyproject.toml'),
+    'utf-8'
+);
+const projectSection = pyproject.match(
+    /^\[project\]\r?\n([\s\S]*?)(?=\r?\n\[|(?![\s\S]))/m
+);
+const versionMatch = projectSection?.[1].match(
+    /^version\s*=\s*["']([^"']+)["']/m
+);
+if (!versionMatch) {
+    throw new Error('Could not find project version in pyproject.toml');
+}
+const version = versionMatch[1];
 
 module.exports = {
     name: 'mainapp',

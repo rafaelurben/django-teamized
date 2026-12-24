@@ -224,6 +224,7 @@ wheels = [
 
 [[package]]
 name = "django-teamized"
+version = "0.5.1"
 source = { editable = "." }
 default-groups = "all"
 dependencies = [
