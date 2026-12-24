@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "django-teamized"
 description = "Ein Tool für Zeitmanagement und Projektplanung"
-version = "0.5.1"
+version = "0.5.2"
 readme = "README.md"
 authors = [{ name = "Rafael Urben", email = "github@rafaelurben.ch" }]
 maintainers = [{ name = "Rafael Urben", email = "github@rafaelurben.ch" }]
