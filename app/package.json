@@ -41,7 +41,7 @@
         "sweetalert2": "11.26.29",
         "sweetalert2-react-content": "~5.1.0",
         "tailwindcss": "^4.1.18",
-        "ts-loader": "^9.5.1",
+        "ts-loader": "^10.0.0",
         "ts-node": "^10.9.2",
         "typescript": "~6.0.0",
         "typescript-eslint": "~8.77.0",
